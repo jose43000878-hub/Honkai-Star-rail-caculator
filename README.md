@@ -1,2 +1,2 @@
 # Honkai-Star-rail-caculator
-first coding
+my python coding
